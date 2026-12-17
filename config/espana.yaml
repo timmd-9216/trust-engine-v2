@@ -1,0 +1,358 @@
+country: espana
+election_date: '2026-11-29'
+start_date: '2026-11-11'
+end_date: '2026-12-04'
+candidates:
+- candidate_id: esp01sanc
+  name: Pedro Sánchez
+  gender: M
+  party: PSOE
+  orientation: Centro-izquierda
+  role: Oficialismo
+  instagram_profile_url: https://www.instagram.com/sanchezcastejon/
+  twitter_profile_url: https://x.com/sanchezcastejon
+  youtube_profile_url: null
+  description: Presidente del Gobierno desde 2018 y secretario general del PSOE. Convocó
+    las elecciones anticipadas del 29N; cabeza de lista por Madrid.
+  keywords:
+  - Pedro Sánchez
+  twitter_username: sanchezcastejon
+  instagram_username: sanchezcastejon
+  youtube_username: null
+  youtube_channel_id: null
+  youtube_uploads_playlist_id: null
+- candidate_id: esp02feij
+  name: Alberto Núñez Feijóo
+  gender: M
+  party: Partido Popular (PP)
+  orientation: Centro-derecha
+  role: Oposición
+  instagram_profile_url: https://www.instagram.com/anunezfeijoo/
+  twitter_profile_url: https://x.com/NunezFeijoo
+  youtube_profile_url: null
+  description: Presidente del Partido Popular y líder de la oposición. Candidato a
+    la presidencia del Gobierno; cabeza de lista por Madrid.
+  keywords:
+  - Alberto Núñez Feijóo
+  twitter_username: NunezFeijoo
+  instagram_username: anunezfeijoo
+  youtube_username: null
+  youtube_channel_id: null
+  youtube_uploads_playlist_id: null
+- candidate_id: esp03abas
+  name: Santiago Abascal
+  gender: M
+  party: Vox
+  orientation: Derecha radical
+  role: Oposición
+  instagram_profile_url: https://www.instagram.com/santi_abascal/
+  twitter_profile_url: https://x.com/Santi_ABASCAL
+  youtube_profile_url: null
+  description: Presidente de Vox. Candidato a la presidencia del Gobierno; cabeza
+    de lista por Madrid.
+  keywords:
+  - Santiago Abascal
+  twitter_username: Santi_ABASCAL
+  instagram_username: santi_abascal
+  youtube_username: null
+  youtube_channel_id: null
+  youtube_uploads_playlist_id: null
+- candidate_id: esp04rufi
+  name: Gabriel Rufián
+  gender: M
+  party: ERC
+  orientation: Izquierda
+  role: Alianza
+  instagram_profile_url: https://www.instagram.com/gabrielrufian/
+  twitter_profile_url: https://x.com/gabrielrufian
+  youtube_profile_url: null
+  description: Portavoz de ERC en el Congreso. Cabeza de lista de ERC por Barcelona.
+  keywords:
+  - Gabriel Rufián
+  twitter_username: gabrielrufian
+  instagram_username: gabrielrufian
+  youtube_username: null
+  youtube_channel_id: null
+  youtube_uploads_playlist_id: null
+- candidate_id: esp05pere
+  name: Alvise Pérez
+  gender: M
+  party: Se Acabó La Fiesta (SALF)
+  orientation: Derecha radical
+  role: Oposición
+  instagram_profile_url: https://www.instagram.com/alviseperez/
+  twitter_profile_url: https://x.com/Alviseperez
+  youtube_profile_url: null
+  description: Eurodiputado y presidente de Se Acabó La Fiesta (SALF); encabeza la
+    candidatura de SALF el 29N.
+  keywords:
+  - Alvise Pérez
+  twitter_username: Alviseperez
+  instagram_username: alviseperez
+  youtube_username: null
+  youtube_channel_id: null
+  youtube_uploads_playlist_id: null
+- candidate_id: esp06cola
+  name: Ada Colau
+  gender: F
+  party: Frente Amplio (Comuns)
+  orientation: Izquierda
+  role: Oficialismo
+  instagram_profile_url: https://www.instagram.com/adacolau/
+  twitter_profile_url: https://x.com/AdaColau
+  youtube_profile_url: null
+  description: Exalcaldesa de Barcelona (2015-2023). Candidata del Frente Amplio (Sumar,
+    IU, Comuns, Más Madrid); cabeza de lista por Barcelona.
+  keywords:
+  - Ada Colau
+  twitter_username: AdaColau
+  instagram_username: adacolau
+  youtube_username: null
+  youtube_channel_id: null
+  youtube_uploads_playlist_id: null
+- candidate_id: esp07mont
+  name: Irene Montero
+  gender: F
+  party: Podemos
+  orientation: Izquierda
+  role: Oposición
+  instagram_profile_url: https://www.instagram.com/i_montero_/
+  twitter_profile_url: https://x.com/IreneMontero
+  youtube_profile_url: null
+  description: Exministra de Igualdad y eurodiputada. Candidata de Podemos a la presidencia
+    del Gobierno; cabeza de lista por Madrid.
+  keywords:
+  - Irene Montero
+  twitter_username: IreneMontero
+  instagram_username: i_montero_
+  youtube_username: null
+  youtube_channel_id: null
+  youtube_uploads_playlist_id: null
+- candidate_id: esp08bela
+  name: Ione Belarra
+  gender: F
+  party: Podemos
+  orientation: Izquierda
+  role: Oposición
+  instagram_profile_url: https://www.instagram.com/ionebelarra/
+  twitter_profile_url: https://x.com/ionebelarra
+  youtube_profile_url: null
+  description: Secretaria general de Podemos y exministra de Derechos Sociales.
+  keywords:
+  - Ione Belarra
+  twitter_username: ionebelarra
+  instagram_username: ionebelarra
+  youtube_username: null
+  youtube_channel_id: null
+  youtube_uploads_playlist_id: null
+- candidate_id: esp09diaz
+  name: Yolanda Díaz
+  gender: F
+  party: Sumar
+  orientation: Izquierda
+  role: Oficialismo
+  instagram_profile_url: https://www.instagram.com/diaz_yolanda_/
+  twitter_profile_url: https://x.com/Yolanda_Diaz_
+  youtube_profile_url: null
+  description: Vicepresidenta segunda del Gobierno y ministra de Trabajo; referente
+    de Sumar.
+  keywords:
+  - Yolanda Díaz
+  twitter_username: Yolanda_Diaz_
+  instagram_username: diaz_yolanda_
+  youtube_username: null
+  youtube_channel_id: null
+  youtube_uploads_playlist_id: null
+- candidate_id: esp10saiz
+  name: Elma Saiz
+  gender: F
+  party: PSOE
+  orientation: Centro-izquierda
+  role: Oficialismo
+  instagram_profile_url: https://www.instagram.com/saizelma/
+  twitter_profile_url: https://x.com/SaizElma
+  youtube_profile_url: null
+  description: Ministra de Inclusión, Seguridad Social y Migraciones y portavoz del
+    Gobierno. Cabeza de lista del PSOE por Navarra.
+  keywords:
+  - Elma Saiz
+  twitter_username: SaizElma
+  instagram_username: saizelma
+  youtube_username: null
+  youtube_channel_id: null
+  youtube_uploads_playlist_id: null
+- candidate_id: esp11redo
+  name: Ana Redondo
+  gender: F
+  party: PSOE
+  orientation: Centro-izquierda
+  role: Oficialismo
+  instagram_profile_url: null
+  twitter_profile_url: https://x.com/_anaredondo_
+  youtube_profile_url: null
+  description: Ministra de Igualdad. Número dos de la lista del PSOE por Valladolid.
+  keywords:
+  - Ana Redondo
+  twitter_username: _anaredondo_
+  instagram_username: null
+  youtube_username: null
+  youtube_channel_id: null
+  youtube_uploads_playlist_id: null
+- candidate_id: esp12mico
+  name: Àgueda Micó
+  gender: F
+  party: Compromís
+  orientation: Izquierda
+  role: Alianza
+  instagram_profile_url: https://www.instagram.com/aguedamico/
+  twitter_profile_url: https://x.com/aguedamico
+  youtube_profile_url: null
+  description: 'Diputada de Compromís en el Congreso. Encabeza la candidatura Compromís:
+    Front Valencià el 29N.'
+  keywords:
+  - Àgueda Micó
+  twitter_username: aguedamico
+  instagram_username: aguedamico
+  youtube_username: null
+  youtube_channel_id: null
+  youtube_uploads_playlist_id: null
+- candidate_id: esp13nogu
+  name: Míriam Nogueras
+  gender: F
+  party: Junts
+  orientation: Centro-derecha
+  role: Oposición
+  instagram_profile_url: https://www.instagram.com/miriamnogueras/
+  twitter_profile_url: https://x.com/miriamnoguerasM
+  youtube_profile_url: null
+  description: Portavoz de Junts en el Congreso. Cabeza de lista de Junts por Barcelona.
+  keywords:
+  - Míriam Nogueras
+  twitter_username: miriamnoguerasM
+  instagram_username: miriamnogueras
+  youtube_username: null
+  youtube_channel_id: null
+  youtube_uploads_playlist_id: null
+- candidate_id: esp14vaqu
+  name: Maribel Vaquero
+  gender: F
+  party: EAJ-PNV
+  orientation: Centro-derecha
+  role: Alianza
+  instagram_profile_url: https://www.instagram.com/maribelvaqueromontero/
+  twitter_profile_url: https://x.com/maribelvaquero_
+  youtube_profile_url: null
+  description: Portavoz del PNV en el Congreso. Cabeza de lista del PNV por Gipuzkoa.
+  keywords:
+  - Maribel Vaquero
+  twitter_username: maribelvaquero_
+  instagram_username: maribelvaqueromontero
+  youtube_username: null
+  youtube_channel_id: null
+  youtube_uploads_playlist_id: null
+- candidate_id: esp15alva
+  name: Cayetana Álvarez de Toledo
+  gender: F
+  party: Partido Popular (PP)
+  orientation: Centro-derecha
+  role: Oposición
+  instagram_profile_url: https://www.instagram.com/cayetana_at/
+  twitter_profile_url: https://x.com/cayetanaAT
+  youtube_profile_url: null
+  description: Diputada del PP. Número dos de la lista del PP por Madrid, detrás de
+    Feijóo.
+  keywords:
+  - Cayetana Álvarez de Toledo
+  twitter_username: cayetanaAT
+  instagram_username: cayetana_at
+  youtube_username: null
+  youtube_channel_id: null
+  youtube_uploads_playlist_id: null
+- candidate_id: esp16muno
+  name: Ester Muñoz
+  gender: F
+  party: Partido Popular (PP)
+  orientation: Centro-derecha
+  role: Oposición
+  instagram_profile_url: https://www.instagram.com/esterci/
+  twitter_profile_url: https://x.com/EsterMunoz85
+  youtube_profile_url: null
+  description: Portavoz del PP en el Congreso. Cabeza de lista del PP por León.
+  keywords:
+  - Ester Muñoz
+  twitter_username: EsterMunoz85
+  instagram_username: esterci
+  youtube_username: null
+  youtube_channel_id: null
+  youtube_uploads_playlist_id: null
+- candidate_id: esp17gama
+  name: Cuca Gamarra
+  gender: F
+  party: Partido Popular (PP)
+  orientation: Centro-derecha
+  role: Oposición
+  instagram_profile_url: https://www.instagram.com/cuca_gamarra/
+  twitter_profile_url: https://x.com/cucagamarra
+  youtube_profile_url: null
+  description: Vicesecretaria de Regeneración Institucional del PP y exportavoz en
+    el Congreso. Cabeza de lista del PP por La Rioja.
+  keywords:
+  - Cuca Gamarra
+  twitter_username: cucagamarra
+  instagram_username: cuca_gamarra
+  youtube_username: null
+  youtube_channel_id: null
+  youtube_uploads_playlist_id: null
+- candidate_id: esp18ayus
+  name: Isabel Díaz Ayuso
+  gender: F
+  party: Partido Popular (PP)
+  orientation: Centro-derecha
+  role: Oposición
+  instagram_profile_url: https://www.instagram.com/isabeldiazayuso/
+  twitter_profile_url: https://x.com/IdiazAyuso
+  youtube_profile_url: null
+  description: Presidenta de la Comunidad de Madrid y del PP de Madrid. No es candidata
+    al Congreso.
+  keywords:
+  - Isabel Díaz Ayuso
+  twitter_username: IdiazAyuso
+  instagram_username: isabeldiazayuso
+  youtube_username: null
+  youtube_channel_id: null
+  youtube_uploads_playlist_id: null
+- candidate_id: esp19mill
+  name: Pepa Millán
+  gender: F
+  party: Vox
+  orientation: Derecha radical
+  role: Oposición
+  instagram_profile_url: https://www.instagram.com/pepa_millan/
+  twitter_profile_url: https://x.com/Pepa_Millan
+  youtube_profile_url: null
+  description: Portavoz de Vox en el Congreso. Número cuatro de la lista de Vox por
+    Madrid.
+  keywords:
+  - Pepa Millán
+  twitter_username: Pepa_Millan
+  instagram_username: pepa_millan
+  youtube_username: null
+  youtube_channel_id: null
+  youtube_uploads_playlist_id: null
+- candidate_id: esp20meer
+  name: Rocío de Meer
+  gender: F
+  party: Vox
+  orientation: Derecha radical
+  role: Oposición
+  instagram_profile_url: https://www.instagram.com/rociodemeer/
+  twitter_profile_url: https://x.com/MeerRocio
+  youtube_profile_url: null
+  description: Diputada de Vox. Cabeza de lista de Vox por Almería.
+  keywords:
+  - Rocío de Meer
+  twitter_username: MeerRocio
+  instagram_username: rociodemeer
+  youtube_username: null
+  youtube_channel_id: null
+  youtube_uploads_playlist_id: null
