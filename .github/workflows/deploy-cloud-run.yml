@@ -315,6 +315,19 @@ jobs:
             fi
           fi
           
+          # Instagram session cookie: created by hand in Secret Manager, never stored in GitHub
+          # (checked with "versions access": the CI account has secretAccessor but not viewer)
+          if gcloud secrets versions access latest --secret=INSTAGRAM_SESSIONID \
+            --project="${GCP_PROJECT_ID}" >/dev/null 2>&1; then
+            if [ -n "${SECRETS_ARGS}" ]; then
+              SECRETS_ARGS="${SECRETS_ARGS},INSTAGRAM_SESSIONID=INSTAGRAM_SESSIONID:latest"
+            else
+              SECRETS_ARGS="--update-secrets=INSTAGRAM_SESSIONID=INSTAGRAM_SESSIONID:latest"
+            fi
+          else
+            echo "⚠ INSTAGRAM_SESSIONID not found or not accessible: Instagram requests will go without cookie"
+          fi
+          
           # Deploy with secrets and env vars
           gcloud run deploy ${{ env.GCP_SCRAPPING_TOOLS_SERVICE_NAME }} \
             --image ${{ env.GCP_REGION }}-docker.pkg.dev/${{ env.GCP_PROJECT_ID }}/${{ env.AR_REPO }}/${{ env.GCP_SERVICE_NAME }}:${{ github.sha }} \
