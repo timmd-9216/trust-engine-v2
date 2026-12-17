@@ -1,7 +1,9 @@
 import logging
 import os
+import random
 import time
 from typing import Literal, Tuple
+from urllib.parse import unquote
 
 import requests
 from dotenv import load_dotenv
@@ -45,6 +47,23 @@ def check_api_usage(token: str | None = None) -> dict:
     return response.json()
 
 
+def instagram_cookie() -> dict | None:
+    """Cookie parameter for an Instagram request, or None if INSTAGRAM_SESSIONID is unset.
+
+    INSTAGRAM_SESSIONID holds one or more comma-separated 'sessionid' cookies; one is
+    picked at random per request. Each value is a login credential: never log or store it.
+    Browsers copy it URL-encoded (%3A for ':'), so it is decoded before sending.
+    """
+    session_ids = [
+        unquote(value.strip())
+        for value in os.getenv("INSTAGRAM_SESSIONID", "").split(",")
+        if value.strip()
+    ]
+    if not session_ids:
+        return None
+    return {"instagram": {"sessionid": random.choice(session_ids)}}
+
+
 def submit(
     token: str,
     query: str,
@@ -56,6 +75,7 @@ def submit(
     timeline_only: bool,
     enable_ai: bool,
     comment_depth: int = 1,
+    cookie: dict | None = None,
 ) -> tuple[str | None, dict]:
     """Submit a data collection job to Information Tracer API.
 
@@ -88,6 +108,8 @@ def submit(
         comment_depth: Depth of comment threads to collect from Instagram (default in this function is 1).
                        The default value for the API is 2, where replies to comments are also collected. Other
                        values set will be ignored.
+        cookie: Optional platform cookies, e.g. {'instagram': {'sessionid': '...'}} (see
+                instagram_cookie()). The returned params only record whether one was used.
 
     Returns:
         A tuple containing:
@@ -180,25 +202,26 @@ def submit(
         "max_post": max_post,
         "sort_by": sort_by,
         "comment_depth": comment_depth,
+        "cookie_used": cookie is not None,
     }
 
+    payload = {
+        "query": query,
+        "token": token,
+        "max_post": max_post,
+        "sort_by": sort_by,
+        "start_date": start_date,
+        "end_date": end_date,
+        "platform_to_collect": [platform],
+        "timeline_only": timeline_only,
+        "enable_ai": enable_ai,
+        "comment_depth": comment_depth,
+    }
+    if cookie is not None:
+        payload["cookie"] = cookie
+
     try:
-        response = requests.post(
-            SUBMIT_URL,
-            timeout=25,
-            json={
-                "query": query,
-                "token": token,
-                "max_post": max_post,
-                "sort_by": sort_by,
-                "start_date": start_date,
-                "end_date": end_date,
-                "platform_to_collect": [platform],
-                "timeline_only": timeline_only,
-                "enable_ai": enable_ai,
-                "comment_depth": comment_depth,
-            },
-        )
+        response = requests.post(SUBMIT_URL, timeout=25, json=payload)
         # Check HTTP status code
         if response.status_code == 429:
             logger.error("Submission failed: Rate limit exceeded (429)")
@@ -434,6 +457,7 @@ def get_post_replies(
         timeline_only=timeline_only,
         enable_ai=enable_ai,
         comment_depth=comment_depth,
+        cookie=instagram_cookie() if platform == "instagram" else None,
     )
 
     if not id_hash256:

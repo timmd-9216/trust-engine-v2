@@ -1655,7 +1655,11 @@ def submit_post_job(
         raise ValueError(error_msg)
 
     # Import here to avoid circular dependencies
-    from trust_api.scrapping_tools.information_tracer import PlatformType, submit
+    from trust_api.scrapping_tools.information_tracer import (
+        PlatformType,
+        instagram_cookie,
+        submit,
+    )
 
     # Validate platform type
     valid_platforms: list[PlatformType] = [
@@ -1679,6 +1683,13 @@ def submit_post_job(
     enable_ai = False
     # start_date and end_date are passed as parameters
 
+    # Instagram may return an empty result when the request has no valid session
+    cookie = instagram_cookie() if platform.lower() == "instagram" else None
+    if platform.lower() == "instagram" and cookie is None:
+        logger.warning(
+            f"Submitting Instagram post_id={post_id} without cookie: INSTAGRAM_SESSIONID is not set"
+        )
+
     # Submit the job
     id_hash256, _ = submit(
         token=settings.information_tracer_api_key,
@@ -1690,6 +1701,7 @@ def submit_post_job(
         platform=platform.lower(),  # type: ignore
         timeline_only=timeline_only,
         enable_ai=enable_ai,
+        cookie=cookie,
     )
 
     return id_hash256
